@@ -1,0 +1,18 @@
+nodes:
+  - id: 1
+    prompt: "Are you a tenant or landlord?"
+    type: choice
+    field: party
+    options:
+      - tenant: 2
+      - landlord: 3
+  - id: 2
+    prompt: "Is your landlord refusing essential repairs?"
+    type: boolean
+    outcome_laws:
+      - "Law about Repairs, Section 4"
+  - id: 3
+    prompt: "Are you seeking to evict?"
+    type: boolean
+    outcome_laws:
+      - "Law about Eviction, Section 2"
